@@ -22,7 +22,3 @@ Meme Sounds is useful for meme enthusiasts, content creators, gamers, streamers,
 ## Explore
 
 Visit **[memesounds.org](https://memesounds.org/)** to explore the collection and try the soundboard.
-
-**Project:** Meme Sounds  
-**Website:** https://memesounds.org/  
-**Type:** Online Meme Soundboard
