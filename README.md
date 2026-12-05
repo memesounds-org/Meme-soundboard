@@ -1,4 +1,4 @@
-# Meme Sounds – Free Online Meme Soundboard
+# Meme Sounds - Free Online Meme Soundboard
 
 [Meme Sounds](https://memesounds.org/) is a free online meme soundboard where you can discover, play, and download funny sounds, viral audio clips, and popular internet sound effects.
 
